@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.obj
+*.layout
+*.cbp
+bin/
+obj/
