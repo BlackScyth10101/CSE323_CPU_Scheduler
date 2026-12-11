@@ -1,5 +1,7 @@
 # CPU Scheduler Simulator
 
+> CSE323 · Operating Systems Design · North South University
+
 A complete **Operating Systems Design (CSE323)** project that simulates five classic CPU scheduling algorithms and, for the first time in this course's project space, runs them **live using real operating-system threads**.
 
 ## Short Introduction
@@ -77,6 +79,3 @@ Average Turnaround Time : 14.50
 - **POSIX threads (pthreads)**
 - Compiled with `gcc` (MSYS2/MinGW), also works on Linux/macOS
 
-## Screenshots
-
-*(add a screenshot of a Gantt chart here)*
